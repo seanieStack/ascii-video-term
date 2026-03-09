@@ -1,0 +1,9 @@
+[package]
+name = "ascii-video"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+image = "0.25.9"
+terminal_size = "0.4.3"
+colored = "3.1.1"
