@@ -71,9 +71,8 @@ pub fn download(url: &str) -> String {
 
     eprintln!("Downloading video...");
     let status = Command::new("yt-dlp")
-        .args(["-o", tmp_str, "--no-playlist", "--merge-output-format", "mp4", url])
+        .args(["-o", tmp_str, "--no-playlist", "--merge-output-format", "mp4", "-S", "res:480,+size", url])
         .stdout(Stdio::null())
-        .stderr(Stdio::null())
         .status()
         .expect("yt-dlp not found — install it with: pip install yt-dlp");
 
