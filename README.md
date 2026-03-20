@@ -4,6 +4,8 @@ Play videos and images as ASCII art in the terminal, with color and audio suppor
 
 ## Demo
 
+https://github.com/user-attachments/assets/f5cac91e-edc1-48fa-8b58-a57b933362a9
+
 
 ## Features
 
